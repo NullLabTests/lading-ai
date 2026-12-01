@@ -9,7 +9,7 @@ done by machines. Static. Offline. No model.
 [![offline only](https://img.shields.io/badge/offline-only-critical.svg)](SECURITY.md)
 [![no model](https://img.shields.io/badge/no%20model-true-brightgreen.svg)](.)
 [![no telemetry](https://img.shields.io/badge/no%20telemetry-true-brightgreen.svg)](.)
-[![tests passing](https://img.shields.io/static/v1?label=tests&message=passing&color=success)](.)
+[![CI](https://github.com/NullLabTests/lading-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/NullLabTests/lading-ai/actions/workflows/ci.yml)
 
 Point `lading` at a folder of **skills**, an **MCP** config, an **agent**
 config, a chat **takeout** (ChatGPT / Claude / Gemini export), or a **git
