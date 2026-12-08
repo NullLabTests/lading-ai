@@ -350,6 +350,15 @@ The test suite runs the real CLI against the fixture suite and asserts exit
 codes, receipts, drop/redact behavior, zip-slip handling, and the network
 ban.
 
+## Related NullLabTests work
+
+`lading` is the manifest/audit layer for agent configs, skills, MCP surfaces, and takeouts. It pairs naturally with other NullLabTests interpretability/auditability work:
+- [jlens-workspace](https://github.com/NullLabTests/jlens-workspace) — J-lens/global-workspace toy for reading/perturbing internal model directions.
+- [Neuralese](https://github.com/NullLabTests/Neuralese) — harness for externalizing latent representations as inspectable RVQ code artifacts.
+- [ProofBench](https://github.com/NullLabTests/ProofBench) / [AlgoLab](https://github.com/NullLabTests/AlgoLab) — bounded, verifiable evidence for improvement claims.
+
+Shared goal: make agent behavior and swarm/emergent dynamics legible, auditable, and governable.
+
 ## License
 
 [MIT](LICENSE). No CLA. If a rule needs the internet, it does not ship.
